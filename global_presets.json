@@ -1,0 +1,13 @@
+{
+  "global_presets": [],
+  "active_preset_index": 0,
+  "default_settings": {
+    "base_path": "//renders/",
+    "filename_prefix": "render_",
+    "use_scene_name": false,
+    "use_incremental_save": true,
+    "render_file_format": "PNG"
+  },
+  "batch_queue": [],
+  "custom_resolutions": []
+}

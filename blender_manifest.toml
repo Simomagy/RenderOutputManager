@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+
+id = "render_output_manager"
+version = "2.0.0"
+name = "Render Output Manager"
+tagline = "Automatic render saving with presets and batch rendering"
+maintainer = "Prysma Studio"
+type = "add-on"
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
